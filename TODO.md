@@ -1,0 +1,3 @@
+- [x] Buat VerifikasiRejectRiskTreatment.jsx berdasarkan VerifikasiRejectRisiko.jsx
+- [x] Buat VerifikasiRejectRiskTreatment.css berdasarkan VerifikasiRejectRisiko.css
+- [x] Verifikasi file sudah dibuat dengan list_files
